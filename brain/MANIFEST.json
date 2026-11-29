@@ -1,0 +1,971 @@
+{
+  "version": "0.2.0",
+  "generatedAt": "2026-11-27T01:16:15.727Z",
+  "totalFiles": 82,
+  "totalLines": 17077,
+  "layers": {
+    "design": 14,
+    "engine": 7,
+    "data": 9,
+    "route": 25,
+    "view": 9,
+    "game-ui": 7,
+    "db-migration": 3,
+    "tooling": 8
+  },
+  "files": {
+    "eslint.config.mjs": {
+      "path": "eslint.config.mjs",
+      "layer": "tooling",
+      "hash": "870f1adccecf",
+      "lines": 19,
+      "bytes": 465,
+      "exports": []
+    },
+    "next.config.ts": {
+      "path": "next.config.ts",
+      "layer": "tooling",
+      "hash": "1965f55aaba9",
+      "lines": 26,
+      "bytes": 622,
+      "exports": []
+    },
+    "package.json": {
+      "path": "package.json",
+      "layer": "tooling",
+      "hash": "db97253c93b8",
+      "lines": 36,
+      "bytes": 964,
+      "exports": []
+    },
+    "postcss.config.mjs": {
+      "path": "postcss.config.mjs",
+      "layer": "tooling",
+      "hash": "dfac7ac2d86d",
+      "lines": 8,
+      "bytes": 94,
+      "exports": []
+    },
+    "scripts/sync-brain.mts": {
+      "path": "scripts/sync-brain.mts",
+      "layer": "tooling",
+      "hash": "d48854bc97c5",
+      "lines": 278,
+      "bytes": 8247,
+      "exports": []
+    },
+    "scripts/test-engines.mts": {
+      "path": "scripts/test-engines.mts",
+      "layer": "tooling",
+      "hash": "d7d24630903f",
+      "lines": 371,
+      "bytes": 11989,
+      "exports": []
+    },
+    "src/app/auth/callback/route.ts": {
+      "path": "src/app/auth/callback/route.ts",
+      "layer": "route",
+      "hash": "58be18d7fae0",
+      "lines": 42,
+      "bytes": 1312,
+      "exports": [
+        "GET"
+      ]
+    },
+    "src/app/auth/confirm/route.ts": {
+      "path": "src/app/auth/confirm/route.ts",
+      "layer": "route",
+      "hash": "efe7692ff7aa",
+      "lines": 40,
+      "bytes": 1271,
+      "exports": [
+        "GET"
+      ]
+    },
+    "src/app/auth/login/page.tsx": {
+      "path": "src/app/auth/login/page.tsx",
+      "layer": "route",
+      "hash": "42d1cd161c61",
+      "lines": 11,
+      "bytes": 273,
+      "exports": [
+        "LoginPage"
+      ]
+    },
+    "src/app/auth/register/page.tsx": {
+      "path": "src/app/auth/register/page.tsx",
+      "layer": "route",
+      "hash": "ed99e3caba86",
+      "lines": 11,
+      "bytes": 279,
+      "exports": [
+        "RegisterPage"
+      ]
+    },
+    "src/app/auth/signout/route.ts": {
+      "path": "src/app/auth/signout/route.ts",
+      "layer": "route",
+      "hash": "04d1f0fe73d4",
+      "lines": 18,
+      "bytes": 487,
+      "exports": [
+        "POST"
+      ]
+    },
+    "src/app/error.tsx": {
+      "path": "src/app/error.tsx",
+      "layer": "route",
+      "hash": "24b1c4cec135",
+      "lines": 40,
+      "bytes": 1310,
+      "exports": [
+        "GlobalError"
+      ]
+    },
+    "src/app/games/2048/page.tsx": {
+      "path": "src/app/games/2048/page.tsx",
+      "layer": "route",
+      "hash": "a0d3256d85fd",
+      "lines": 19,
+      "bytes": 531,
+      "exports": [
+        "Game2048Page",
+        "metadata"
+      ]
+    },
+    "src/app/games/block-blast/page.tsx": {
+      "path": "src/app/games/block-blast/page.tsx",
+      "layer": "route",
+      "hash": "126fd8f9e9c1",
+      "lines": 19,
+      "bytes": 575,
+      "exports": [
+        "BlockBlastPage",
+        "metadata"
+      ]
+    },
+    "src/app/games/brick-breaker/page.tsx": {
+      "path": "src/app/games/brick-breaker/page.tsx",
+      "layer": "route",
+      "hash": "0af43dbae834",
+      "lines": 19,
+      "bytes": 591,
+      "exports": [
+        "BrickBreakerPage",
+        "metadata"
+      ]
+    },
+    "src/app/games/memory-match/page.tsx": {
+      "path": "src/app/games/memory-match/page.tsx",
+      "layer": "route",
+      "hash": "53df6271de61",
+      "lines": 19,
+      "bytes": 577,
+      "exports": [
+        "MemoryMatchPage",
+        "metadata"
+      ]
+    },
+    "src/app/games/minesweeper/page.tsx": {
+      "path": "src/app/games/minesweeper/page.tsx",
+      "layer": "route",
+      "hash": "b8a32dd920e2",
+      "lines": 19,
+      "bytes": 598,
+      "exports": [
+        "MinesweeperPage",
+        "metadata"
+      ]
+    },
+    "src/app/games/sudoku/page.tsx": {
+      "path": "src/app/games/sudoku/page.tsx",
+      "layer": "route",
+      "hash": "84f41ec15a8f",
+      "lines": 19,
+      "bytes": 538,
+      "exports": [
+        "SudokuPage",
+        "metadata"
+      ]
+    },
+    "src/app/games/tetris/page.tsx": {
+      "path": "src/app/games/tetris/page.tsx",
+      "layer": "route",
+      "hash": "7f6ba62c9ad2",
+      "lines": 19,
+      "bytes": 531,
+      "exports": [
+        "TetrisPage",
+        "metadata"
+      ]
+    },
+    "src/app/globals.css": {
+      "path": "src/app/globals.css",
+      "layer": "route",
+      "hash": "095cad3d68f7",
+      "lines": 9,
+      "bytes": 206,
+      "exports": []
+    },
+    "src/app/history/page.tsx": {
+      "path": "src/app/history/page.tsx",
+      "layer": "route",
+      "hash": "a2389333a79d",
+      "lines": 6,
+      "bytes": 125,
+      "exports": [
+        "HistoryPage"
+      ]
+    },
+    "src/app/layout.tsx": {
+      "path": "src/app/layout.tsx",
+      "layer": "route",
+      "hash": "c39a09239966",
+      "lines": 96,
+      "bytes": 3308,
+      "exports": [
+        "RootLayout",
+        "metadata",
+        "viewport"
+      ]
+    },
+    "src/app/leaderboard/page.tsx": {
+      "path": "src/app/leaderboard/page.tsx",
+      "layer": "route",
+      "hash": "062f61416a0a",
+      "lines": 6,
+      "bytes": 141,
+      "exports": [
+        "LeaderboardPage"
+      ]
+    },
+    "src/app/loading.tsx": {
+      "path": "src/app/loading.tsx",
+      "layer": "route",
+      "hash": "700bea1913ed",
+      "lines": 13,
+      "bytes": 387,
+      "exports": [
+        "Loading"
+      ]
+    },
+    "src/app/manifest.ts": {
+      "path": "src/app/manifest.ts",
+      "layer": "route",
+      "hash": "440346a1640c",
+      "lines": 22,
+      "bytes": 547,
+      "exports": [
+        "manifest"
+      ]
+    },
+    "src/app/not-found.tsx": {
+      "path": "src/app/not-found.tsx",
+      "layer": "route",
+      "hash": "3e149ee76192",
+      "lines": 28,
+      "bytes": 990,
+      "exports": [
+        "NotFound"
+      ]
+    },
+    "src/app/page.tsx": {
+      "path": "src/app/page.tsx",
+      "layer": "route",
+      "hash": "1d4a2efce051",
+      "lines": 6,
+      "bytes": 122,
+      "exports": [
+        "HomePage"
+      ]
+    },
+    "src/app/profile/page.tsx": {
+      "path": "src/app/profile/page.tsx",
+      "layer": "route",
+      "hash": "02bce6c9edfe",
+      "lines": 11,
+      "bytes": 271,
+      "exports": [
+        "ProfilePage"
+      ]
+    },
+    "src/app/robots.ts": {
+      "path": "src/app/robots.ts",
+      "layer": "route",
+      "hash": "06825161b8a7",
+      "lines": 19,
+      "bytes": 458,
+      "exports": [
+        "robots"
+      ]
+    },
+    "src/app/sitemap.ts": {
+      "path": "src/app/sitemap.ts",
+      "layer": "route",
+      "hash": "ca807a61d07a",
+      "lines": 18,
+      "bytes": 718,
+      "exports": [
+        "sitemap"
+      ]
+    },
+    "src/components/AppProviders.tsx": {
+      "path": "src/components/AppProviders.tsx",
+      "layer": "view",
+      "hash": "e5dec809cf03",
+      "lines": 444,
+      "bytes": 12135,
+      "exports": [
+        "AppProviders",
+        "useApp"
+      ]
+    },
+    "src/components/AuthForm.tsx": {
+      "path": "src/components/AuthForm.tsx",
+      "layer": "view",
+      "hash": "a09fc8395461",
+      "lines": 426,
+      "bytes": 14180,
+      "exports": [
+        "AuthForm"
+      ]
+    },
+    "src/components/GalleryHome.tsx": {
+      "path": "src/components/GalleryHome.tsx",
+      "layer": "view",
+      "hash": "4596b959e69b",
+      "lines": 404,
+      "bytes": 15906,
+      "exports": [
+        "GalleryHome"
+      ]
+    },
+    "src/components/games/BlockBlastGame.tsx": {
+      "path": "src/components/games/BlockBlastGame.tsx",
+      "layer": "game-ui",
+      "hash": "21683fd40f1a",
+      "lines": 1224,
+      "bytes": 44647,
+      "exports": [
+        "BlockBlastGame"
+      ]
+    },
+    "src/components/games/BrickBreakerGame.tsx": {
+      "path": "src/components/games/BrickBreakerGame.tsx",
+      "layer": "game-ui",
+      "hash": "1c1ec710b56b",
+      "lines": 1057,
+      "bytes": 36181,
+      "exports": [
+        "BrickBreakerGame"
+      ]
+    },
+    "src/components/games/Game2048.tsx": {
+      "path": "src/components/games/Game2048.tsx",
+      "layer": "game-ui",
+      "hash": "7a0789025b08",
+      "lines": 565,
+      "bytes": 19331,
+      "exports": [
+        "Game2048"
+      ]
+    },
+    "src/components/games/MemoryMatchGame.tsx": {
+      "path": "src/components/games/MemoryMatchGame.tsx",
+      "layer": "game-ui",
+      "hash": "b170c0141575",
+      "lines": 483,
+      "bytes": 15843,
+      "exports": [
+        "MemoryMatchGame"
+      ]
+    },
+    "src/components/games/MinesweeperGame.tsx": {
+      "path": "src/components/games/MinesweeperGame.tsx",
+      "layer": "game-ui",
+      "hash": "08e489ba955c",
+      "lines": 512,
+      "bytes": 16662,
+      "exports": [
+        "MinesweeperGame"
+      ]
+    },
+    "src/components/games/SudokuGame.tsx": {
+      "path": "src/components/games/SudokuGame.tsx",
+      "layer": "game-ui",
+      "hash": "cb917753ac99",
+      "lines": 773,
+      "bytes": 26125,
+      "exports": [
+        "SudokuGame"
+      ]
+    },
+    "src/components/games/TetrisGame.tsx": {
+      "path": "src/components/games/TetrisGame.tsx",
+      "layer": "game-ui",
+      "hash": "b25684ac9a5a",
+      "lines": 878,
+      "bytes": 28117,
+      "exports": [
+        "TetrisGame"
+      ]
+    },
+    "src/components/HistoryView.tsx": {
+      "path": "src/components/HistoryView.tsx",
+      "layer": "view",
+      "hash": "7ac89101b60a",
+      "lines": 377,
+      "bytes": 14509,
+      "exports": [
+        "HistoryView"
+      ]
+    },
+    "src/components/LeaderboardView.tsx": {
+      "path": "src/components/LeaderboardView.tsx",
+      "layer": "view",
+      "hash": "3d808daaab4e",
+      "lines": 260,
+      "bytes": 10556,
+      "exports": [
+        "LeaderboardView"
+      ]
+    },
+    "src/components/Navbar.tsx": {
+      "path": "src/components/Navbar.tsx",
+      "layer": "view",
+      "hash": "fdda68cc9d66",
+      "lines": 250,
+      "bytes": 9235,
+      "exports": [
+        "Navbar"
+      ]
+    },
+    "src/components/ProfileView.tsx": {
+      "path": "src/components/ProfileView.tsx",
+      "layer": "view",
+      "hash": "38a6567a1de9",
+      "lines": 355,
+      "bytes": 12760,
+      "exports": [
+        "ProfileView"
+      ]
+    },
+    "src/components/ThemeBackdrop.tsx": {
+      "path": "src/components/ThemeBackdrop.tsx",
+      "layer": "view",
+      "hash": "3e367a2163a4",
+      "lines": 10,
+      "bytes": 253,
+      "exports": [
+        "ThemeBackdrop"
+      ]
+    },
+    "src/components/ThemeSwitcher.tsx": {
+      "path": "src/components/ThemeSwitcher.tsx",
+      "layer": "view",
+      "hash": "d296931e8224",
+      "lines": 122,
+      "bytes": 4455,
+      "exports": [
+        "ThemeSwitcher"
+      ]
+    },
+    "src/design/artwork/BrandMark.tsx": {
+      "path": "src/design/artwork/BrandMark.tsx",
+      "layer": "design",
+      "hash": "36aa7432f8b9",
+      "lines": 17,
+      "bytes": 542,
+      "exports": [
+        "BrandMark"
+      ]
+    },
+    "src/design/artwork/GameArtwork.tsx": {
+      "path": "src/design/artwork/GameArtwork.tsx",
+      "layer": "design",
+      "hash": "25b0b8c1ee42",
+      "lines": 126,
+      "bytes": 6451,
+      "exports": [
+        "DesignGameId",
+        "GameArtwork"
+      ]
+    },
+    "src/design/backdrop/ThemeBackdrop.tsx": {
+      "path": "src/design/backdrop/ThemeBackdrop.tsx",
+      "layer": "design",
+      "hash": "a14e1ba55d56",
+      "lines": 66,
+      "bytes": 2562,
+      "exports": [
+        "ThemeBackdropVisual"
+      ]
+    },
+    "src/design/game-ui/CompletionCard.tsx": {
+      "path": "src/design/game-ui/CompletionCard.tsx",
+      "layer": "design",
+      "hash": "bb02dac7ee67",
+      "lines": 121,
+      "bytes": 3500,
+      "exports": [
+        "CompletionCard"
+      ]
+    },
+    "src/design/game-ui/DifficultyBar.tsx": {
+      "path": "src/design/game-ui/DifficultyBar.tsx",
+      "layer": "design",
+      "hash": "3400512a2003",
+      "lines": 38,
+      "bytes": 942,
+      "exports": [
+        "DifficultyBar",
+        "DifficultyKey"
+      ]
+    },
+    "src/design/game-ui/GameHeader.tsx": {
+      "path": "src/design/game-ui/GameHeader.tsx",
+      "layer": "design",
+      "hash": "486a04705dff",
+      "lines": 40,
+      "bytes": 1041,
+      "exports": [
+        "GameHeader"
+      ]
+    },
+    "src/design/game-ui/GameSkeleton.tsx": {
+      "path": "src/design/game-ui/GameSkeleton.tsx",
+      "layer": "design",
+      "hash": "c3f4ef03ae32",
+      "lines": 25,
+      "bytes": 976,
+      "exports": [
+        "GameSkeleton"
+      ]
+    },
+    "src/design/game-ui/HintBanner.tsx": {
+      "path": "src/design/game-ui/HintBanner.tsx",
+      "layer": "design",
+      "hash": "74f8b5ac1e41",
+      "lines": 34,
+      "bytes": 876,
+      "exports": [
+        "HintBanner"
+      ]
+    },
+    "src/design/game-ui/ResumeBanner.tsx": {
+      "path": "src/design/game-ui/ResumeBanner.tsx",
+      "layer": "design",
+      "hash": "13d8c6cceefa",
+      "lines": 48,
+      "bytes": 1194,
+      "exports": [
+        "ResumeBanner"
+      ]
+    },
+    "src/design/primitives/Modal.tsx": {
+      "path": "src/design/primitives/Modal.tsx",
+      "layer": "design",
+      "hash": "286302a9157b",
+      "lines": 68,
+      "bytes": 1611,
+      "exports": [
+        "Modal"
+      ]
+    },
+    "src/design/primitives/StatTile.tsx": {
+      "path": "src/design/primitives/StatTile.tsx",
+      "layer": "design",
+      "hash": "bc9550922cdf",
+      "lines": 38,
+      "bytes": 932,
+      "exports": [
+        "StatTile",
+        "StatTone"
+      ]
+    },
+    "src/design/tokens/components.css": {
+      "path": "src/design/tokens/components.css",
+      "layer": "design",
+      "hash": "b935999c1cf3",
+      "lines": 111,
+      "bytes": 2731,
+      "exports": []
+    },
+    "src/design/tokens/themes.css": {
+      "path": "src/design/tokens/themes.css",
+      "layer": "design",
+      "hash": "1538a25fd567",
+      "lines": 168,
+      "bytes": 4206,
+      "exports": []
+    },
+    "src/design/tokens/themes.ts": {
+      "path": "src/design/tokens/themes.ts",
+      "layer": "design",
+      "hash": "30ec9feaa78e",
+      "lines": 165,
+      "bytes": 4487,
+      "exports": [
+        "DEFAULT_THEME",
+        "THEMES",
+        "ThemeConfig",
+        "ThemeId",
+        "getThemeConfig",
+        "isValidTheme"
+      ]
+    },
+    "src/lib/audio.ts": {
+      "path": "src/lib/audio.ts",
+      "layer": "data",
+      "hash": "ccd78c65f259",
+      "lines": 130,
+      "bytes": 3514,
+      "exports": [
+        "SoundEffect",
+        "playSound",
+        "soundEngine"
+      ]
+    },
+    "src/lib/gameRegistry.ts": {
+      "path": "src/lib/gameRegistry.ts",
+      "layer": "data",
+      "hash": "2924d4b99459",
+      "lines": 112,
+      "bytes": 2628,
+      "exports": [
+        "ALL_GAME_IDS",
+        "GAME_BY_ID",
+        "GAME_REGISTRY",
+        "GameCategory",
+        "GameMetaSpec",
+        "createDefaultProgressMap",
+        "makeDefaultGameProgress"
+      ]
+    },
+    "src/lib/games/blockBlastEngine.ts": {
+      "path": "src/lib/games/blockBlastEngine.ts",
+      "layer": "engine",
+      "hash": "9cdadd021931",
+      "lines": 1211,
+      "bytes": 31832,
+      "exports": [
+        "BLOCK_CAMPAIGN_LEVELS",
+        "BLOCK_GRID_SIZE",
+        "BLOCK_UPGRADES",
+        "BlockBlastState",
+        "BlockCampaignLevel",
+        "BlockCell",
+        "BlockCellKind",
+        "BlockHint",
+        "BlockPiece",
+        "BlockSkillCharges",
+        "BlockUpgradeDef",
+        "applyBomb",
+        "applyHammer",
+        "applyReroll",
+        "applyRotatePiece",
+        "calculateBlockRewards",
+        "canPlaceBlock",
+        "computeBestBlockMove",
+        "createCampaignState",
+        "createEndlessState",
+        "generateTray",
+        "getPreviewClearedLines",
+        "hasAnyValidMove",
+        "placeBlock",
+        "rotateShape90"
+      ]
+    },
+    "src/lib/games/brickBreakerEngine.ts": {
+      "path": "src/lib/games/brickBreakerEngine.ts",
+      "layer": "engine",
+      "hash": "7d94f5d72dc1",
+      "lines": 1121,
+      "bytes": 28168,
+      "exports": [
+        "BB_HEIGHT",
+        "BB_WIDTH",
+        "BRICK_CAMPAIGN_LEVELS",
+        "BRICK_UPGRADES",
+        "Ball",
+        "Brick",
+        "BrickBreakerHint",
+        "BrickBreakerState",
+        "BrickCampaignLevel",
+        "BrickKind",
+        "BrickUpgradeDef",
+        "FallingCapsule",
+        "LaserBolt",
+        "PowerUpType",
+        "StepEvents",
+        "StepInput",
+        "activateShield",
+        "calculateBrickRewards",
+        "computeBrickBreakerHint",
+        "createBrickBreakerState",
+        "fireLaser",
+        "launchBall",
+        "stepBrickBreaker",
+        "triggerSplitBall"
+      ]
+    },
+    "src/lib/games/game2048Engine.ts": {
+      "path": "src/lib/games/game2048Engine.ts",
+      "layer": "engine",
+      "hash": "b32c33845273",
+      "lines": 340,
+      "bytes": 9137,
+      "exports": [
+        "DIFFICULTY_2048_CONFIG",
+        "Difficulty2048Config",
+        "Direction2048",
+        "GRID_2048_SIZE",
+        "Game2048Hint",
+        "Game2048State",
+        "calculate2048Rewards",
+        "canMove2048",
+        "computeBest2048Move",
+        "continue2048Endless",
+        "create2048State",
+        "getMaxTile2048",
+        "slide2048"
+      ]
+    },
+    "src/lib/games/memoryMatchEngine.ts": {
+      "path": "src/lib/games/memoryMatchEngine.ts",
+      "layer": "engine",
+      "hash": "69a29b2e472b",
+      "lines": 244,
+      "bytes": 6498,
+      "exports": [
+        "MEMORY_CONFIG",
+        "MEMORY_SYMBOLS",
+        "MemoryCard",
+        "MemoryDifficultyConfig",
+        "MemoryHint",
+        "MemoryMatchState",
+        "MemorySymbolDef",
+        "calculateMemoryRewards",
+        "createMemoryMatchState",
+        "flipMemoryCard",
+        "getMemoryHint",
+        "resolveMismatch"
+      ]
+    },
+    "src/lib/games/minesweeperEngine.ts": {
+      "path": "src/lib/games/minesweeperEngine.ts",
+      "layer": "engine",
+      "hash": "df71438281b5",
+      "lines": 443,
+      "bytes": 11451,
+      "exports": [
+        "MINESWEEPER_CONFIG",
+        "MinesweeperCell",
+        "MinesweeperConfig",
+        "MinesweeperHint",
+        "MinesweeperState",
+        "calculateMinesweeperRewards",
+        "chordReveal",
+        "createMinesweeperState",
+        "getMinesweeperHint",
+        "revealCell",
+        "toggleFlag"
+      ]
+    },
+    "src/lib/games/sudokuEngine.ts": {
+      "path": "src/lib/games/sudokuEngine.ts",
+      "layer": "engine",
+      "hash": "e0795328d270",
+      "lines": 431,
+      "bytes": 11263,
+      "exports": [
+        "SudokuHint",
+        "calculateSudokuScore",
+        "cloneBoard",
+        "generateSudoku",
+        "getCandidates",
+        "getConflicts",
+        "getSudokuHint",
+        "isSudokuSolved",
+        "isValidPlacement"
+      ]
+    },
+    "src/lib/games/tetrisEngine.ts": {
+      "path": "src/lib/games/tetrisEngine.ts",
+      "layer": "engine",
+      "hash": "b0366af126bc",
+      "lines": 385,
+      "bytes": 9734,
+      "exports": [
+        "ActivePiece",
+        "TETRIS_COLS",
+        "TETRIS_DIFFICULTIES",
+        "TETRIS_ROWS",
+        "TETROMINO_COLORS",
+        "TetrisDifficultyConfig",
+        "TetrisHint",
+        "TetrominoType",
+        "calculateTetrisRewards",
+        "canPlace",
+        "computeBestTetrisMove",
+        "createBag",
+        "createTetrisBoard",
+        "getGhostY",
+        "getPieceMatrix",
+        "lockAndClearLines",
+        "spawnPiece",
+        "tryRotate"
+      ]
+    },
+    "src/lib/i18n.ts": {
+      "path": "src/lib/i18n.ts",
+      "layer": "data",
+      "hash": "97d2679236cb",
+      "lines": 637,
+      "bytes": 30160,
+      "exports": [
+        "DIFFICULTIES",
+        "TranslationBundle",
+        "formatDuration",
+        "formatStr",
+        "getDifficultyLabel",
+        "getGameName",
+        "getResultLabel",
+        "getTranslations",
+        "translations"
+      ]
+    },
+    "src/lib/storage/gameStorage.ts": {
+      "path": "src/lib/storage/gameStorage.ts",
+      "layer": "data",
+      "hash": "bb4f4bd40bf5",
+      "lines": 630,
+      "bytes": 18488,
+      "exports": [
+        "GuestStore",
+        "fetchLeaderboard",
+        "fetchPlayHistory",
+        "hasGuestDataToSync",
+        "loadAllProgress",
+        "loadGameProgress",
+        "purchaseUpgrade",
+        "readGuestStore",
+        "recordGameCompletion",
+        "saveGameStateSnapshot",
+        "spendHintCoins",
+        "syncGuestDataToCloud",
+        "writeGuestStore"
+      ]
+    },
+    "src/lib/supabase/client.ts": {
+      "path": "src/lib/supabase/client.ts",
+      "layer": "data",
+      "hash": "1cd1ae3ac1b7",
+      "lines": 20,
+      "bytes": 512,
+      "exports": [
+        "createClient",
+        "isSupabaseConfigured"
+      ]
+    },
+    "src/lib/supabase/proxy.ts": {
+      "path": "src/lib/supabase/proxy.ts",
+      "layer": "data",
+      "hash": "ee98ff79b9c6",
+      "lines": 49,
+      "bytes": 1356,
+      "exports": [
+        "updateSession"
+      ]
+    },
+    "src/lib/supabase/server.ts": {
+      "path": "src/lib/supabase/server.ts",
+      "layer": "data",
+      "hash": "85e8926e84e6",
+      "lines": 30,
+      "bytes": 802,
+      "exports": [
+        "createClient"
+      ]
+    },
+    "src/lib/supabase/types.ts": {
+      "path": "src/lib/supabase/types.ts",
+      "layer": "data",
+      "hash": "5d6ef24698f9",
+      "lines": 107,
+      "bytes": 2304,
+      "exports": [
+        "Difficulty",
+        "GameCompletionPayload",
+        "GameCompletionResponse",
+        "GameId",
+        "GameMode",
+        "GameProgress",
+        "GameResult",
+        "GameSession",
+        "LeaderboardEntry",
+        "Locale",
+        "Profile"
+      ]
+    },
+    "src/lib/themes.ts": {
+      "path": "src/lib/themes.ts",
+      "layer": "data",
+      "hash": "9177226b7b6c",
+      "lines": 9,
+      "bytes": 139,
+      "exports": []
+    },
+    "src/proxy.ts": {
+      "path": "src/proxy.ts",
+      "layer": "route",
+      "hash": "d72332969603",
+      "lines": 13,
+      "bytes": 331,
+      "exports": [
+        "config",
+        "proxy"
+      ]
+    },
+    "supabase/migrations/0001_init_medylan_schema.sql": {
+      "path": "supabase/migrations/0001_init_medylan_schema.sql",
+      "layer": "db-migration",
+      "hash": "3688353574e8",
+      "lines": 481,
+      "bytes": 16366,
+      "exports": []
+    },
+    "supabase/migrations/0002_revoke_handle_new_user_exec.sql": {
+      "path": "supabase/migrations/0002_revoke_handle_new_user_exec.sql",
+      "layer": "db-migration",
+      "hash": "c1962d810d58",
+      "lines": 2,
+      "bytes": 86,
+      "exports": []
+    },
+    "supabase/migrations/0003_add_three_new_games.sql": {
+      "path": "supabase/migrations/0003_add_three_new_games.sql",
+      "layer": "db-migration",
+      "hash": "6e22cd0ed80a",
+      "lines": 169,
+      "bytes": 6056,
+      "exports": []
+    },
+    "tsconfig.json": {
+      "path": "tsconfig.json",
+      "layer": "tooling",
+      "hash": "5c51df4c59f4",
+      "lines": 35,
+      "bytes": 670,
+      "exports": []
+    },
+    "vercel.json": {
+      "path": "vercel.json",
+      "layer": "tooling",
+      "hash": "ed4555b2d968",
+      "lines": 6,
+      "bytes": 105,
+      "exports": []
+    }
+  }
+}
