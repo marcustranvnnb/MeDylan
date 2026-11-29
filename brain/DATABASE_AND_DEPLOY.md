@@ -27,9 +27,9 @@
 2. **Environment Variables on Vercel Project Settings** (Production & Preview):
    - `NEXT_PUBLIC_SUPABASE_URL` = `https://xaabwaieqdvebjiudhxf.supabase.co`
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` = *(from `.env.local`)*
-   - `NEXT_PUBLIC_SITE_URL` = `https://<your-production-domain>.vercel.app` (optional; falls back to `VERCEL_URL`)
+   - `NEXT_PUBLIC_SITE_URL` = `https://medylan-beta.vercel.app` (optional; falls back to `VERCEL_URL`)
 3. **Supabase Auth Redirect URLs**:
-   - Add `https://<your-production-domain>.vercel.app/**` and `https://<your-project>-*.vercel.app/**` to **Supabase Dashboard → Authentication → URL Configuration → Redirect URLs**.
+   - Add `https://medylan-beta.vercel.app/**` and `https://medylan-*.vercel.app/**` to **Supabase Dashboard → Authentication → URL Configuration → Redirect URLs**.
 4. **Deploy Command**:
    ```bash
    npx vercel --prod
