@@ -301,6 +301,24 @@ export const translations = {
       languageSection: 'Ngôn ngữ hiển thị',
       guestSyncNote: 'Đồng bộ từ chế độ Khách',
     },
+    intro: {
+      badge: 'Câu chuyện MeDylan',
+      title: 'Mẹ của Dylan',
+      subtitle:
+        'Được tạo nên từ tình yêu của Mẹ dành cho Dylan — nơi những giờ phút giải trí trở thành khoảnh khắc ấm áp, tinh tế và an toàn cho cả gia đình.',
+      tagline: 'Góc nhỏ bình yên của Mẹ và Dylan — Chơi vui mỗi ngày, rèn trí tuệ bền lâu.',
+      enterBtn: 'Khám phá MeDylan',
+      skipBtn: 'Bỏ qua',
+      replayBtn: 'Giới thiệu Mẹ của Dylan',
+    },
+    cookies: {
+      badge: 'Bảo mật Cookie',
+      title: 'Cookie bảo mật & Quyền riêng tư',
+      description:
+        'MeDylan sử dụng cookie bảo mật HttpOnly, SameSite=Lax và mã hóa HTTPS để bảo vệ phiên chơi của bạn. Bạn có thể chọn lưu tùy chọn cá nhân hoặc chỉ dùng cookie thiết yếu.',
+      acceptAll: 'Chấp nhận tất cả',
+      essentialOnly: 'Chỉ cookie thiết yếu',
+    },
   },
   en: {
     brandName: 'MeDylan',
@@ -599,6 +617,24 @@ export const translations = {
       themeSection: 'Choose Background Theme',
       languageSection: 'Interface Language',
       guestSyncNote: 'Guest Data Sync',
+    },
+    intro: {
+      badge: 'The MeDylan Story',
+      title: "Dylan's Mom",
+      subtitle:
+        'Crafted with a mother’s love for Dylan — turning everyday puzzle and arcade moments into a warm, thoughtful, and safe sanctuary.',
+      tagline: 'A cozy corner by Dylan’s Mom — Play with joy, sharpen the mind every day.',
+      enterBtn: 'Enter MeDylan',
+      skipBtn: 'Skip',
+      replayBtn: "Meet Dylan's Mom",
+    },
+    cookies: {
+      badge: 'Cookie Security',
+      title: 'Secure Cookies & Privacy',
+      description:
+        'MeDylan protects your session with hardened HttpOnly, SameSite=Lax, HTTPS-only cookies. Choose whether to enable preference cookies or keep strictly essential ones.',
+      acceptAll: 'Accept All',
+      essentialOnly: 'Essential Only',
     },
   },
 };

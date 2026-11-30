@@ -3,6 +3,8 @@ import './globals.css';
 import { AppProviders } from '@/components/AppProviders';
 import { ThemeBackdrop } from '@/components/ThemeBackdrop';
 import { Navbar } from '@/components/Navbar';
+import { MomDylanIntroController } from '@/components/MomDylanIntroController';
+import { CookieConsent } from '@/components/CookieConsent';
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
@@ -88,6 +90,8 @@ export default function RootLayout({
           <footer className="border-t border-[var(--border-subtle)] py-5 text-center text-xs text-[var(--text-muted)]">
             MeDylan Arcade &amp; Puzzle Gallery • Sudoku • Tetris • Block Puzzle • Brick Breaker • 2048 • Minesweeper • Memory Matrix
           </footer>
+          <MomDylanIntroController />
+          <CookieConsent />
         </AppProviders>
       </body>
     </html>

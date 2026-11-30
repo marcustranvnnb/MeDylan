@@ -22,7 +22,7 @@
 
 1. **Configuration Files**:
    - `vercel.json`: `{ "$schema": "https://openapi.vercel.sh/vercel.json", "framework": "nextjs", "regions": ["sin1"] }`
-   - `next.config.ts`: `cacheComponents: true`, `partialPrefetching: true`, `reactStrictMode: true`, `poweredByHeader: false`, security headers.
+   - `next.config.ts`: `cacheComponents: true`, `partialPrefetching: true`, `reactStrictMode: true`, `poweredByHeader: false`, security headers (including HSTS `Strict-Transport-Security`), and hardened `HttpOnly`/`SameSite=Lax`/`Secure` cookies (`src/lib/security/cookies.ts`, `/api/consent`, `src/lib/supabase/proxy.ts`).
    - SEO & Fallbacks: `src/app/robots.ts`, `src/app/sitemap.ts`, `src/app/manifest.ts`, `src/app/loading.tsx`, `src/app/not-found.tsx`, `src/app/error.tsx`.
 2. **Environment Variables on Vercel Project Settings** (Production & Preview):
    - `NEXT_PUBLIC_SUPABASE_URL` = `https://xaabwaieqdvebjiudhxf.supabase.co`

@@ -1,5 +1,24 @@
 import { createServerClient } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
+import {
+  COOKIE_NAMES,
+  getSecureServerCookieOptions,
+  hardenCookieOptions,
+} from '@/lib/security/cookies';
+
+function attachSessionGuardCookie(
+  request: NextRequest,
+  response: NextResponse,
+): NextResponse {
+  if (!request.cookies.get(COOKIE_NAMES.sessionGuard)?.value) {
+    response.cookies.set(
+      COOKIE_NAMES.sessionGuard,
+      crypto.randomUUID(),
+      getSecureServerCookieOptions(60 * 60 * 24 * 30),
+    );
+  }
+  return response;
+}
 
 export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({
@@ -10,7 +29,7 @@ export async function updateSession(request: NextRequest) {
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
   if (!url || !key) {
-    return supabaseResponse;
+    return attachSessionGuardCookie(request, supabaseResponse);
   }
 
   const supabase = createServerClient(url, key, {
@@ -26,7 +45,7 @@ export async function updateSession(request: NextRequest) {
           request,
         });
         cookiesToSet.forEach(({ name, value, options }) => {
-          supabaseResponse.cookies.set(name, value, options);
+          supabaseResponse.cookies.set(name, value, hardenCookieOptions(options));
         });
         if (headers) {
           Object.entries(headers).forEach(([headerKey, headerValue]) => {
@@ -44,5 +63,5 @@ export async function updateSession(request: NextRequest) {
     // Ignore transient auth refresh errors on public routes.
   }
 
-  return supabaseResponse;
+  return attachSessionGuardCookie(request, supabaseResponse);
 }

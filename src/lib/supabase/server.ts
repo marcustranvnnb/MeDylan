@@ -1,5 +1,6 @@
 import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
+import { hardenCookieOptions } from '@/lib/security/cookies';
 
 export async function createClient() {
   const cookieStore = await cookies();
@@ -18,7 +19,7 @@ export async function createClient() {
       setAll(cookiesToSet) {
         try {
           cookiesToSet.forEach(({ name, value, options }) => {
-            cookieStore.set(name, value, options);
+            cookieStore.set(name, value, hardenCookieOptions(options));
           });
         } catch {
           // Called from a Server Component; proxy.ts handles refreshing cookies.

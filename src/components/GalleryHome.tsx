@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   Coins,
   Gamepad2,
+  Heart,
   Palette,
   Play,
   Sparkles,
@@ -157,6 +158,17 @@ export function GalleryHome() {
                 <Trophy className="h-4 w-4 text-[var(--warning)]" />
                 <span>{t.nav.leaderboard}</span>
               </Link>
+              <button
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  window.dispatchEvent(new CustomEvent('medylan:open-intro'));
+                }}
+                className="medylan-btn-secondary inline-flex items-center gap-2 px-4 py-2.5 text-sm"
+              >
+                <Heart className="h-4 w-4 text-[var(--accent-secondary)]" />
+                <span>{t.intro.replayBtn}</span>
+              </button>
             </div>
           </div>
 

@@ -1,14 +1,14 @@
 {
   "version": "0.2.0",
-  "generatedAt": "2026-11-27T01:16:15.727Z",
-  "totalFiles": 82,
-  "totalLines": 17077,
+  "generatedAt": "2026-11-29T16:36:24.074Z",
+  "totalFiles": 88,
+  "totalLines": 17746,
   "layers": {
-    "design": 14,
+    "design": 16,
     "engine": 7,
-    "data": 9,
-    "route": 25,
-    "view": 9,
+    "data": 10,
+    "route": 26,
+    "view": 11,
     "game-ui": 7,
     "db-migration": 3,
     "tooling": 8
@@ -25,9 +25,9 @@
     "next.config.ts": {
       "path": "next.config.ts",
       "layer": "tooling",
-      "hash": "1965f55aaba9",
-      "lines": 26,
-      "bytes": 622,
+      "hash": "0f68b9dea130",
+      "lines": 27,
+      "bytes": 717,
       "exports": []
     },
     "package.json": {
@@ -61,6 +61,17 @@
       "lines": 371,
       "bytes": 11989,
       "exports": []
+    },
+    "src/app/api/consent/route.ts": {
+      "path": "src/app/api/consent/route.ts",
+      "layer": "route",
+      "hash": "d26757e8ed70",
+      "lines": 63,
+      "bytes": 1431,
+      "exports": [
+        "GET",
+        "POST"
+      ]
     },
     "src/app/auth/callback/route.ts": {
       "path": "src/app/auth/callback/route.ts",
@@ -220,9 +231,9 @@
     "src/app/layout.tsx": {
       "path": "src/app/layout.tsx",
       "layer": "route",
-      "hash": "c39a09239966",
-      "lines": 96,
-      "bytes": 3308,
+      "hash": "d69aefd73280",
+      "lines": 100,
+      "bytes": 3514,
       "exports": [
         "RootLayout",
         "metadata",
@@ -330,12 +341,22 @@
         "AuthForm"
       ]
     },
+    "src/components/CookieConsent.tsx": {
+      "path": "src/components/CookieConsent.tsx",
+      "layer": "view",
+      "hash": "9eeab657ed9d",
+      "lines": 86,
+      "bytes": 2371,
+      "exports": [
+        "CookieConsent"
+      ]
+    },
     "src/components/GalleryHome.tsx": {
       "path": "src/components/GalleryHome.tsx",
       "layer": "view",
-      "hash": "4596b959e69b",
-      "lines": 404,
-      "bytes": 15906,
+      "hash": "a39fbe567d44",
+      "lines": 416,
+      "bytes": 16403,
       "exports": [
         "GalleryHome"
       ]
@@ -428,6 +449,16 @@
       "bytes": 10556,
       "exports": [
         "LeaderboardView"
+      ]
+    },
+    "src/components/MomDylanIntroController.tsx": {
+      "path": "src/components/MomDylanIntroController.tsx",
+      "layer": "view",
+      "hash": "573f5ab6301b",
+      "lines": 65,
+      "bytes": 1656,
+      "exports": [
+        "MomDylanIntroController"
       ]
     },
     "src/components/Navbar.tsx": {
@@ -562,6 +593,28 @@
         "ResumeBanner"
       ]
     },
+    "src/design/intro/MomDylanIntro.tsx": {
+      "path": "src/design/intro/MomDylanIntro.tsx",
+      "layer": "design",
+      "hash": "3a8343c3c6a5",
+      "lines": 184,
+      "bytes": 6271,
+      "exports": [
+        "MomDylanIntro",
+        "MomDylanIntroCopy"
+      ]
+    },
+    "src/design/primitives/CookieConsentBanner.tsx": {
+      "path": "src/design/primitives/CookieConsentBanner.tsx",
+      "layer": "design",
+      "hash": "24919af205d8",
+      "lines": 73,
+      "bytes": 2202,
+      "exports": [
+        "CookieConsentBanner",
+        "CookieConsentCopy"
+      ]
+    },
     "src/design/primitives/Modal.tsx": {
       "path": "src/design/primitives/Modal.tsx",
       "layer": "design",
@@ -594,9 +647,9 @@
     "src/design/tokens/themes.css": {
       "path": "src/design/tokens/themes.css",
       "layer": "design",
-      "hash": "1538a25fd567",
-      "lines": 168,
-      "bytes": 4206,
+      "hash": "e68ebc888720",
+      "lines": 231,
+      "bytes": 5283,
       "exports": []
     },
     "src/design/tokens/themes.ts": {
@@ -820,9 +873,9 @@
     "src/lib/i18n.ts": {
       "path": "src/lib/i18n.ts",
       "layer": "data",
-      "hash": "97d2679236cb",
-      "lines": 637,
-      "bytes": 30160,
+      "hash": "c9540b66ce0c",
+      "lines": 673,
+      "bytes": 31943,
       "exports": [
         "DIFFICULTIES",
         "TranslationBundle",
@@ -835,12 +888,27 @@
         "translations"
       ]
     },
+    "src/lib/security/cookies.ts": {
+      "path": "src/lib/security/cookies.ts",
+      "layer": "data",
+      "hash": "9e549ae5ae65",
+      "lines": 62,
+      "bytes": 1459,
+      "exports": [
+        "COOKIE_NAMES",
+        "CookieConsentChoice",
+        "SecureCookieOptions",
+        "getSecureServerCookieOptions",
+        "hardenCookieOptions",
+        "isProductionEnv"
+      ]
+    },
     "src/lib/storage/gameStorage.ts": {
       "path": "src/lib/storage/gameStorage.ts",
       "layer": "data",
-      "hash": "bb4f4bd40bf5",
+      "hash": "3ae5e4ddf4f7",
       "lines": 630,
-      "bytes": 18488,
+      "bytes": 18486,
       "exports": [
         "GuestStore",
         "fetchLeaderboard",
@@ -871,9 +939,9 @@
     "src/lib/supabase/proxy.ts": {
       "path": "src/lib/supabase/proxy.ts",
       "layer": "data",
-      "hash": "ee98ff79b9c6",
-      "lines": 49,
-      "bytes": 1356,
+      "hash": "b989acb48cdf",
+      "lines": 68,
+      "bytes": 1901,
       "exports": [
         "updateSession"
       ]
@@ -881,9 +949,9 @@
     "src/lib/supabase/server.ts": {
       "path": "src/lib/supabase/server.ts",
       "layer": "data",
-      "hash": "85e8926e84e6",
-      "lines": 30,
-      "bytes": 802,
+      "hash": "00b99d7c095f",
+      "lines": 31,
+      "bytes": 885,
       "exports": [
         "createClient"
       ]
